@@ -92,5 +92,5 @@ python inferencia_lora.py
 ---
 
 ## Nota Final
-Este projeto foi desenvolvido como **trabalho de grupo de universidade** (Álvaro Conceição, Robim Ferreira, Sérgio Mota e Vítor Pinto).  
+Este projeto foi desenvolvido como **trabalho de grupo de universidade**
 A minha principal contribuição foi a **criação da lógica para as dores de ouvido (fluxo ouvido em Prolog)** e o desenvolvimento da **maior parte da Parte 2 (integração com LLaMA/LoRA e fine-tuning)**, assegurando a ligação entre os diferentes paradigmas (simbólico e estatístico).
